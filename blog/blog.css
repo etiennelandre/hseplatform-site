@@ -304,3 +304,7 @@ footer{padding:40px 64px;background:var(--black);border-top:1px solid var(--line
   .prose .flow.dash li+li,.prose .flow.solid li+li{margin-top:0}
   .prose .flow.dash li::before,.prose .flow.solid li::before{display:none}
 }
+
+/* ── TYPO : Tilt Warp réservée aux grands titres, Rubik pour les petits titres et l'interface ── */
+.nav-cta,.eyebrow,.meta .av,.cat,.fv-k,.fv-tl b,.tag,.more,.card h3,.prose h3,.prose ol.steps li::before,.box-t,.tbl th,.timeline li b{font-family:var(--ui);font-weight:600}
+.nav-links a{font-family:var(--ui);font-weight:500}
