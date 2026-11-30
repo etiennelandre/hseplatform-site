@@ -416,6 +416,32 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue-2);outline-off
 .dk .eyebrow{color:var(--blue-2)}
 .sw:not(.dk) .eyebrow{color:var(--blue-3)}
 
+/* ── SECTION VOIX ── */
+.vx-wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px;align-items:center}
+.dk .vx-card{border-color:transparent;box-shadow:0 30px 80px rgba(0,0,0,.35)}
+.vx-card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:26px;box-shadow:0 24px 60px rgba(6,31,73,.08)}
+.vx-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}
+.vx-top b{font-family:var(--display-2);font-weight:400;font-size:15px;color:var(--ink)}
+.vx-lang{display:inline-flex;padding:4px;border-radius:10px;background:var(--off);border:1px solid var(--line)}
+.vx-lang button{border:0;background:transparent;font:500 13px var(--ui);color:var(--text-2);padding:7px 14px;border-radius:7px;cursor:pointer;transition:all .2s}
+.vx-lang button.on{background:#061f49;color:#fff}
+.vx-list{display:grid;gap:10px}
+.vx-item{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;width:100%;text-align:left;border:1px solid var(--line);background:var(--white);border-radius:12px;padding:12px 14px;cursor:pointer;font:inherit;color:inherit;transition:border-color .2s,background .2s,transform .2s}
+.vx-item:hover{border-color:var(--blue);transform:translateY(-1px)}
+.vx-item.on{border-color:#0b3875;background:#f2f6fd}
+.vx-ic{width:44px;height:44px;border-radius:50%;background:#0b3875;color:#fff;display:grid;place-items:center;flex:none}
+.vx-ic svg{width:18px;height:18px;fill:currentColor}
+.vx-ic .pa,.vx-item.on .pl{display:none}.vx-item.on .pa{display:block}
+.vx-k{display:block;font-family:var(--display-2);font-size:14px;color:#061f49;margin-bottom:2px}
+.vx-x{display:block;font-size:14px;line-height:1.5;color:var(--text-2)}
+.vx-bars{display:none;gap:3px;align-items:flex-end;height:14px;margin-left:8px;vertical-align:middle}
+.vx-item.on .vx-bars{display:inline-flex}
+.vx-bars i{width:3px;background:var(--blue);border-radius:2px;animation:vxb 1s ease-in-out infinite}
+.vx-bars i:nth-child(2){animation-delay:.15s}.vx-bars i:nth-child(3){animation-delay:.3s}.vx-bars i:nth-child(4){animation-delay:.45s}
+@keyframes vxb{0%,100%{height:4px}50%{height:14px}}
+@media (prefers-reduced-motion:reduce){.vx-bars i{animation:none;height:10px}}
+@media (max-width:900px){.vx-wrap{grid-template-columns:1fr;gap:36px}.vx-card{padding:18px}.vx-top{flex-wrap:wrap}}
+
 /* variantes si une section repasse en sombre (classe dk) */
 .dk .prob-card,.dk .cbl,.dk .vcard,.dk .testi-card,.dk .feat-card,.dk .jic{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.1)}
 .dk .pc-title,.dk .cbl-t,.dk .vh,.dk .t-name,.dk .fc-title,.dk .jt,.dk .jcap,.dk .pv-title{color:#fff}
@@ -1267,6 +1293,30 @@ svg.mk{fill:currentColor !important;stroke:none !important}
   </div>
 </div>
 
+<!-- VOIX : CONSIGNES LUES À VOIX HAUTE -->
+<div class="sw dk" id="voix">
+  <div class="si">
+    <div class="vx-wrap">
+      <div>
+        <div class="eyebrow r">Consignes à voix haute</div>
+        <h2 class="sec-title r d1">Vos consignes de sécurité,<br><em>lues à voix haute.</em></h2>
+        <p class="sec-body r d2">Chaque consigne du parcours d'accueil peut être écoutée, en français ou en anglais. Utile pour vos collaborateurs internes et externes qui lisent difficilement, ou qui ne maîtrisent pas le français. Écoutez le rendu sur quelques consignes types.</p>
+      </div>
+      <div class="vx-card r d2">
+        <div class="vx-top"><b>Choisissez une consigne</b><div class="vx-lang" role="group" aria-label="Langue de la voix"><button type="button" class="on" data-l="fr" aria-pressed="true">Français</button><button type="button" data-l="en" aria-pressed="false">English</button></div></div>
+        <div class="vx-list" id="vxList">
+          <button type="button" class="vx-item" data-id="bienvenue"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">Accueil<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">Bienvenue sur le site. Avant d'entrer en zone de production, merci de suivre ce parcours d'accueil sécurité jusqu'au bout.</span></span></button>
+          <button type="button" class="vx-item" data-id="epi"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">EPI<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">Le port du casque, des lunettes et des chaussures de sécurité est obligatoire dans tous les ateliers.</span></span></button>
+          <button type="button" class="vx-item" data-id="evacuation"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">Évacuation<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">En cas d'alarme d'évacuation, arrêtez votre travail, quittez le bâtiment par la sortie la plus proche et rejoignez le point de rassemblement.</span></span></button>
+          <button type="button" class="vx-item" data-id="permis"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">Permis de travail<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">Avant toute intervention, présentez-vous au poste de garde. Votre permis de travail doit être signé par le responsable de zone.</span></span></button>
+          <button type="button" class="vx-item" data-id="atex"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">Zone ATEX<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">Les zones ATEX sont signalées par un panneau triangulaire. Les téléphones et les outils non certifiés y sont interdits.</span></span></button>
+          <button type="button" class="vx-item" data-id="circulation"><span class="vx-ic"><svg class="pl" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><svg class="pa" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></span><span><span class="vx-k">Circulation<span class="vx-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span></span><span class="vx-x">La vitesse est limitée à vingt kilomètres heure sur le site. Les piétons circulent uniquement dans les allées marquées au sol.</span></span></button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
 <!-- BLOG -->
 <div class="sw alt" id="blog">
   <div class="si">
@@ -1442,6 +1492,29 @@ async function sendForm(e) {
 
 // ── MESURE : lecture de la vidéo de démo (une fois par page) ──
 (function(){var v=document.querySelector('video');if(!v)return;v.addEventListener('play',function(){try{if(window.umami)umami.track('lecture-video-demo');}catch(_){}},{once:true});})();
+
+// ── VOIX : écoute des consignes ──
+(function(){
+  var list=document.getElementById('vxList'); if(!list) return;
+  var D=[{"id": "bienvenue", "t": {"fr": "Accueil", "en": "Welcome"}, "x": {"fr": "Bienvenue sur le site. Avant d'entrer en zone de production, merci de suivre ce parcours d'accueil sécurité jusqu'au bout.", "en": "Welcome to the site. Before entering the production area, please complete this safety induction from start to finish."}}, {"id": "epi", "t": {"fr": "EPI", "en": "PPE"}, "x": {"fr": "Le port du casque, des lunettes et des chaussures de sécurité est obligatoire dans tous les ateliers.", "en": "Hard hats, safety glasses and safety shoes are mandatory in all workshops."}}, {"id": "evacuation", "t": {"fr": "Évacuation", "en": "Evacuation"}, "x": {"fr": "En cas d'alarme d'évacuation, arrêtez votre travail, quittez le bâtiment par la sortie la plus proche et rejoignez le point de rassemblement.", "en": "If the evacuation alarm sounds, stop your work, leave the building by the nearest exit and go to the assembly point."}}, {"id": "permis", "t": {"fr": "Permis de travail", "en": "Work permit"}, "x": {"fr": "Avant toute intervention, présentez-vous au poste de garde. Votre permis de travail doit être signé par le responsable de zone.", "en": "Before starting any work, report to the gatehouse. Your work permit must be signed by the area manager."}}, {"id": "atex", "t": {"fr": "Zone ATEX", "en": "ATEX zone"}, "x": {"fr": "Les zones ATEX sont signalées par un panneau triangulaire. Les téléphones et les outils non certifiés y sont interdits.", "en": "ATEX zones are marked with a triangular sign. Phones and non-certified tools are forbidden inside."}}, {"id": "circulation", "t": {"fr": "Circulation", "en": "Traffic"}, "x": {"fr": "La vitesse est limitée à vingt kilomètres heure sur le site. Les piétons circulent uniquement dans les allées marquées au sol.", "en": "The speed limit on site is twenty kilometres per hour. Pedestrians must stay in the marked walkways."}}], lang='fr', cur=null, au=new Audio(); au.preload='none';
+  var items=[].slice.call(list.querySelectorAll('.vx-item'));
+  function reset(){items.forEach(function(b){b.classList.remove('on');b.setAttribute('aria-pressed','false');});cur=null;}
+  function render(){items.forEach(function(b,i){var d=D[i];b.querySelector('.vx-k').firstChild.nodeValue=d.t[lang];b.querySelector('.vx-x').textContent=d.x[lang];b.setAttribute('aria-label',(lang==='fr'?'Écouter : ':'Listen: ')+d.x[lang]);});}
+  au.addEventListener('ended',reset); au.addEventListener('error',reset);
+  items.forEach(function(b,i){b.setAttribute('aria-pressed','false');b.addEventListener('click',function(){
+    if(cur===b){au.pause();reset();return;}
+    au.pause(); reset(); cur=b; b.classList.add('on'); b.setAttribute('aria-pressed','true');
+    au.src='audio/voix/'+D[i].id+'-'+lang+'.mp3'; au.currentTime=0;
+    var p=au.play(); if(p&&p.catch)p.catch(reset);
+    try{if(window.umami)umami.track('ecoute-voix',{consigne:D[i].id,langue:lang});}catch(_){}
+  });});
+  [].slice.call(document.querySelectorAll('.vx-lang button')).forEach(function(t){t.addEventListener('click',function(){
+    lang=t.getAttribute('data-l'); au.pause(); reset();
+    [].slice.call(document.querySelectorAll('.vx-lang button')).forEach(function(o){var on=o===t;o.classList.toggle('on',on);o.setAttribute('aria-pressed',on?'true':'false');});
+    render();
+  });});
+  render();
+})();
 
 // ── MODALS ──
 function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
