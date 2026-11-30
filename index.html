@@ -572,6 +572,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--blue-2);outline-off
 .cf-input{padding:12px 16px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:10px;font-size:14px;font-family:var(--ui);font-weight:400;color:#fff;outline:none;transition:border-color .2s,background .2s;width:100%}
 .cf-input:focus{border-color:var(--blue);background:rgba(255,255,255,.1)}
 .cf-input::placeholder{color:rgba(255,255,255,.25)}
+select.cf-input{appearance:auto;cursor:pointer}select.cf-input option{color:#061f49;background:#fff}
 .cf-textarea{min-height:96px;resize:vertical}
 .cf-footer{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
 .cf-submit{padding:14px 32px;border-radius:10px;background:var(--blue);color:#fff;font-family:var(--display-2);font-size:15px;border:none;transition:all .25s}
@@ -913,6 +914,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
   .cbl-photos figure{height:240px}
 }
 </style>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="a41518d9-e603-496a-95a9-72b948b7b218" data-domains="hseplatform.fr"></script>
 </head>
 <body>
 
@@ -938,7 +940,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
     <a href="#parcours">Démo</a>
     <a href="blog/">Blog</a>
   </div>
-  <a href="#contact" class="nav-cta">Diagnostic 30 min</a>
+  <a href="#contact" data-umami-event="clic-diagnostic" class="nav-cta">Diagnostic 30 min</a>
 </nav>
 
 <!-- HERO -->
@@ -953,7 +955,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
       <h1>Le logiciel d’accueil sécurité et d’onboarding <em>de vos sites industriels.</em></h1>
       <p class="lead">HSEPlatform est une plateforme en ligne : vous y publiez vos accueils sécurité, vos formations et vos fiches d’onboarding. Vos collaborateurs internes et externes se forment avant d’arriver, le poste de garde vérifie leur certificat en cinq secondes, et vous gardez la preuve pour l’audit.</p>
       <div class="cta">
-        <a class="btn-main" href="#contact">Réserver mon diagnostic de 30 min</a>
+        <a class="btn-main" href="#contact" data-umami-event="clic-diagnostic">Réserver mon diagnostic de 30 min</a>
         <a class="hero-link" href="#grille">Voir le parcours en 5 écrans <span aria-hidden="true">→</span></a>
       </div>
       <ul class="chips2">
@@ -1042,7 +1044,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
       <li class="r d3"><b>Chacun valide sa partie</b><p>Avec le rôle Intervenant, le chef d’équipe ou le tuteur complète et valide uniquement ce qui le concerne.</p></li>
       <li class="r d1"><b>Statut et historique</b><p>Fiches à venir, en cours, en retard ou terminées. Chaque validation est horodatée et nominative.</p></li>
     </ol>
-    <div class="onb-cta r"><a class="btn-main" href="#contact">Voir l’onboarding sur vos postes en 30 min</a></div>
+    <div class="onb-cta r"><a class="btn-main" href="#contact" data-umami-event="clic-diagnostic">Voir l’onboarding sur vos postes en 30 min</a></div>
   </div>
 </section>
 
@@ -1329,6 +1331,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
           <div class="cf-group"><label class="cf-label" for="cfEmail">Email professionnel *</label><input type="email" class="cf-input" id="cfEmail" placeholder="j.dupont@entreprise.fr" required></div>
           <div class="cf-group"><label class="cf-label" for="cfEnt">Entreprise</label><input type="text" class="cf-input" id="cfEnt" placeholder="Nom de votre entreprise"></div>
           <div class="cf-group"><label class="cf-label" for="cfTel">Téléphone</label><input type="tel" class="cf-input" id="cfTel" placeholder="+33 6 00 00 00 00"></div>
+          <div class="cf-group cf-full"><label class="cf-label" for="cfSrc">Comment avez-vous connu HSEPlatform ?</label><select class="cf-input" id="cfSrc"><option value="">Choisir (facultatif)</option><option>LinkedIn</option><option>Recherche Google</option><option>Article du blog</option><option>Bouche-à-oreille</option><option>Salon ou événement</option><option>Autre</option></select></div>
           <div class="cf-group cf-full"><label class="cf-label" for="cfMsg">Votre message</label><textarea class="cf-input cf-textarea" id="cfMsg" placeholder="Votre site, le nombre de personnes accueillies par mois, votre façon de faire aujourd’hui..."></textarea></div>
         </div>
         <div class="cf-footer">
@@ -1369,10 +1372,10 @@ svg.mk{fill:currentColor !important;stroke:none !important}
     <div class="modal-hd"><div class="modal-ttl">Politique de confidentialité</div><button class="modal-cls" onclick="closeModal('mRGPD')">✕</button></div>
     <div class="modal-body">
       <h3>Responsable du traitement</h3><p>Etienne LANDRE, cofondateur de HSEPlatform<br>7 boulevard de Balmont, 69009 Lyon<br>E-mail : <a href="mailto:contact@hseplatform.fr">contact@hseplatform.fr</a></p>
-      <h3>Formulaire de contact</h3><ul><li>Données : nom et prénom, e-mail professionnel, entreprise, téléphone, message</li><li>Finalité : répondre à votre demande et organiser un diagnostic ou une démonstration</li><li>Base légale : mesures précontractuelles prises à votre demande</li><li>Conservation : 3 ans à compter de notre dernier échange</li><li>Prestataire : le formulaire est transmis par Formspree, Inc. (États-Unis), qui nous le fait suivre par e-mail. Vos données ne sont ni vendues ni cédées.</li></ul>
+      <h3>Formulaire de contact</h3><ul><li>Données : nom et prénom, e-mail professionnel, entreprise, téléphone, message, et si vous l'indiquez, la façon dont vous avez connu HSEPlatform</li><li>Finalité : répondre à votre demande et organiser un diagnostic ou une démonstration</li><li>Base légale : mesures précontractuelles prises à votre demande</li><li>Conservation : 3 ans à compter de notre dernier échange</li><li>Prestataire : le formulaire est transmis par Formspree, Inc. (États-Unis), qui nous le fait suivre par e-mail. Vos données ne sont ni vendues ni cédées.</li></ul>
       <h3>Données des collaborateurs formés sur la plateforme</h3><p>Lorsqu'une entreprise cliente utilise HSEPlatform, elle est responsable du traitement des données de ses collaborateurs, internes et externes. HSEPlatform agit pour son compte, en tant que sous-traitant, selon le contrat conclu avec elle.</p><ul><li>Données : nom et prénom, e-mail professionnel, poste et entreprise, résultats de formation (score, date, certificat)</li><li>Finalités : suivi des formations HSE obligatoires, génération des attestations, justification de la conformité réglementaire</li><li>Base légale : obligations de formation à la sécurité prévues par le Code du travail (art. L4141-2 et R4511-1 et suivants) et intérêt légitime de l'entreprise cliente</li><li>Conservation : 5 ans à compter de la date de formation</li><li>Hébergement : OVH Cloud, serveurs situés en France</li></ul>
       <h3>Vos droits</h3><p>Vous disposez d'un droit d'accès, de rectification, d'effacement, d'opposition, de limitation et de portabilité de vos données. Écrivez à <a href="mailto:contact@hseplatform.fr">contact@hseplatform.fr</a>. Si vous avez été formé par une entreprise cliente, vous pouvez aussi vous adresser à elle. Vous pouvez enfin introduire une réclamation auprès de la CNIL (cnil.fr).</p>
-      <h3>Cookies et mesure d'audience</h3><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de mesure d'audience ni de publicité. Il retient seulement, le temps de votre visite, que la fenêtre de démonstration vous a déjà été proposée, pour ne pas l'afficher deux fois.</p>
+      <h3>Cookies et mesure d'audience</h3><p>Ce site ne dépose aucun cookie et n'utilise aucun outil de publicité. Pour mesurer sa fréquentation, il utilise Umami Cloud, un outil de mesure d'audience sans cookie, dont les données sont hébergées dans l'Union européenne. Umami produit uniquement des statistiques globales : pages consultées, site ou lien d'origine (par exemple LinkedIn ou Google), pays, type d'appareil et navigateur, clics sur les boutons de contact et envoi du formulaire. Ces statistiques ne permettent pas de vous identifier, rien n'est enregistré sur votre appareil, et elles sont conservées 6 mois. Le site retient seulement, le temps de votre visite, que la fenêtre de démonstration vous a déjà été proposée, pour ne pas l'afficher deux fois.</p>
       <h3>Hébergement du site et services tiers</h3><p>Le site est hébergé par GitHub Pages, qui enregistre l'adresse IP des visiteurs pour des raisons de sécurité. Les polices (Google Fonts) et la bibliothèque d'animation (cdnjs, Cloudflare) sont chargées depuis des serveurs tiers, qui reçoivent elles aussi votre adresse IP.</p>
       <h3>Vidéo de démonstration</h3><p>La vidéo de démonstration est hébergée sur ce site, avec les autres pages. Sa lecture ne fait appel à aucun service tiers et ne dépose aucun cookie.</p>
     </div>
@@ -1386,7 +1389,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
     <a href="#mentions-legales" onclick="openModal('mMentions');return false;">Mentions légales</a>
     <a href="#confidentialite" onclick="openModal('mRGPD');return false;">Politique de confidentialité</a>
     <a href="blog/">Blog</a>
-    <a href="#contact">Contact</a>
+    <a href="#contact" data-umami-event="clic-diagnostic">Contact</a>
   </div>
   <div class="ft-copy"><a href="mailto:contact@hseplatform.fr">contact@hseplatform.fr</a> · © 2026 HSEPlatform · Tous droits réservés</div>
 </footer>
@@ -1398,7 +1401,7 @@ svg.mk{fill:currentColor !important;stroke:none !important}
     <div class="demo-pop-eb">Accueil sécurité digitalisé</div>
     <div class="demo-pop-t" id="demoPopT">Votre accueil sécurité, diagnostiqué en 30 minutes</div>
     <p class="demo-pop-p">On passe en revue l’arrivée de vos collaborateurs internes et externes, vos supports et vos points de blocage, puis on vous montre ce que la plateforme change sur votre site.</p>
-    <a href="#contact" class="demo-pop-cta" onclick="closeDemoPop()">Réserver mon diagnostic &rarr;</a>
+    <a href="#contact" data-umami-event="clic-diagnostic" class="demo-pop-cta" onclick="closeDemoPop()">Réserver mon diagnostic &rarr;</a>
     <button class="demo-pop-later" onclick="closeDemoPop()">Plus tard</button>
   </div>
 </div>
@@ -1431,11 +1434,14 @@ async function sendForm(e) {
   const btn=document.getElementById('cfBtn'),txt=document.getElementById('cfTxt');
   btn.disabled=true; txt.textContent='Envoi en cours…';
   try {
-    const res=await fetch('https://formspree.io/f/maqkenpz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({nom:document.getElementById('cfNom').value,email:document.getElementById('cfEmail').value,entreprise:document.getElementById('cfEnt').value,telephone:document.getElementById('cfTel').value,message:document.getElementById('cfMsg').value})});
-    if(res.ok){document.getElementById('cf').style.display='none';document.getElementById('cfOk').style.display='block';}
+    const res=await fetch('https://formspree.io/f/maqkenpz',{method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},body:JSON.stringify({nom:document.getElementById('cfNom').value,email:document.getElementById('cfEmail').value,entreprise:document.getElementById('cfEnt').value,telephone:document.getElementById('cfTel').value,message:document.getElementById('cfMsg').value,connu_par:document.getElementById('cfSrc').value})});
+    if(res.ok){try{if(window.umami)umami.track('demande-diagnostic',{connu_par:document.getElementById('cfSrc').value||'non renseigné'});}catch(_){}document.getElementById('cf').style.display='none';document.getElementById('cfOk').style.display='block';}
     else throw new Error();
   } catch{document.getElementById('cfErr').style.display='block';btn.disabled=false;txt.textContent='Envoyer ma demande →';}
 }
+
+// ── MESURE : lecture de la vidéo de démo (une fois par page) ──
+(function(){var v=document.querySelector('video');if(!v)return;v.addEventListener('play',function(){try{if(window.umami)umami.track('lecture-video-demo');}catch(_){}},{once:true});})();
 
 // ── MODALS ──
 function openModal(id){document.getElementById(id).classList.add('open');document.body.style.overflow='hidden';}
