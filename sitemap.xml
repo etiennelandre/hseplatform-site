@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://hseplatform.fr/blog/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -48,6 +48,11 @@
   <url>
     <loc>https://hseplatform.fr/blog/accueil-securite-donnees-hebergement-france-cloud-act.html</loc>
     <lastmod>2026-11-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://hseplatform.fr/blog/modules-scorm-accueil-securite-entreprises-exterieures.html</loc>
+    <lastmod>2026-12-04</lastmod>
     <priority>0.7</priority>
   </url>
 </urlset>

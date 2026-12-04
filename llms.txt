@@ -32,6 +32,7 @@ Contact : contact@hseplatform.fr. Diagnostic de votre accueil sécurité en 30 m
 - [Accueil sécurité : Google Forms, Microsoft Forms, Kahoot, LMS ou outil dédié ?](https://hseplatform.fr/blog/accueil-securite-google-forms-microsoft-forms-kahoot-lms.html): comparatif critère par critère
 - [Accueil sécurité en no-code ou outil dédié ?](https://hseplatform.fr/blog/accueil-securite-no-code-flexio-power-apps-appsheet.html): Flexio, Kizeo Forms, Power Apps, AppSheet
 - [Données d'accueil sécurité : en France ou à l'étranger ?](https://hseplatform.fr/blog/accueil-securite-donnees-hebergement-france-cloud-act.html): Cloud Act, RGPD, questions à poser à son fournisseur
+- [Modules SCORM pour les entreprises extérieures](https://hseplatform.fr/blog/modules-scorm-accueil-securite-entreprises-exterieures.html): déposer ses modules Articulate ou iSpring tels quels, bonnes pratiques terrain
 - [ISO 45001 et MASE en 2026](https://hseplatform.fr/blog/iso-45001-mase-2026.html): révision de l'ISO 45001, MASE 2024
 - [Sites Seveso : bilan 2025 de l'inspection](https://hseplatform.fr/blog/sites-seveso-bilan-inspection-2025.html): chiffres clés et priorités de contrôle 2026
 - [Glossaire de l'accueil sécurité](https://hseplatform.fr/blog/glossaire-accueil-securite.html): plan de prévention, protocole de sécurité, MASE, Seveso et autres termes
