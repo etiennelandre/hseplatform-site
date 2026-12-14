@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /ressources/HSEPlatform-check-list-accueil-securite.pdf
+Disallow: /blog/check-list-merci.html
 
 Sitemap: https://hseplatform.fr/sitemap.xml
