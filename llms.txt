@@ -25,6 +25,14 @@ Contact : contact@hseplatform.fr. Diagnostic de votre accueil sécurité en 30 m
 - [Accueil HSEPlatform](https://hseplatform.fr/): présentation du logiciel, démo vidéo de 2 minutes, questions fréquentes
 - [Blog](https://hseplatform.fr/blog/): articles pour les responsables HSE des sites industriels
 
+## Solutions par usage
+
+- [Accueil sécurité des entreprises extérieures](https://hseplatform.fr/solutions/accueil-securite-entreprises-exterieures.html): former les sous-traitants avant l'arrivée, vérification au poste de garde, preuve pour l'audit
+- [Accueil sécurité des visiteurs](https://hseplatform.fr/solutions/accueil-securite-visiteurs.html): briefing sécurité court avant la visite, trace de chaque passage
+- [Accueil sécurité par QR code](https://hseplatform.fr/solutions/accueil-securite-qr-code.html): QR code à l'entrée pour lancer l'accueil, certificat vérifiable par QR code
+- [Onboarding sécurité des nouveaux arrivants](https://hseplatform.fr/solutions/onboarding-securite-nouveaux-arrivants.html): accueil sécurité dès l'embauche, fiche d'arrivée suivie par RH, HSE et tuteur
+- [Check-list accueil sécurité en 12 points](https://hseplatform.fr/blog/check-list-accueil-securite.html): PDF gratuit, obligations et bonnes pratiques
+
 ## Articles
 
 - [Passeport de prévention : obligations des employeurs](https://hseplatform.fr/blog/passeport-de-prevention-employeurs.html): espace employeurs, délais de déclaration, impact sur les formations sécurité
